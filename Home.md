@@ -1,4 +1,5 @@
-Welcome to the ProjectHash wiki!
+# Welcome to the Project Hash wiki!
+This is a project to store and manage recipes and recommend recipes based on ingredients.
 
 # How to install
 ## Download installer on the phone
