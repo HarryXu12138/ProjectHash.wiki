@@ -1,4 +1,4 @@
-# Welcome to the ProjectHash wiki!
+Welcome to the ProjectHash wiki!
 
 # How to install
 ## Download installer on the phone
